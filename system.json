@@ -85,6 +85,15 @@
         "compatibility": {
           "minimum": "0.3.0"
         }
+      },
+      {
+        "id": "tagmar-token-fx",
+        "type": "module",
+        "manifest": "https://raw.githubusercontent.com/piratabarba-blip/modulos_foundry/v14/tagmar-token-fx/module.json",
+        "compatibility": {
+          "minimum": "1.5.2"
+        },
+        "reason": "Automação das magias e animações opcionais."
       }
     ]
   },
