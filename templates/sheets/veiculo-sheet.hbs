@@ -1,6 +1,6 @@
 <form class="tv-form form_tagmar" autocomplete="off">
 <header class="sheet-header tv-v-header">
-  <div class="container_dados tv-v-brand"><a href="https://www.tagmar.com.br/wiki/search.aspx" class="tagmarlink tagmarLogoText">Tagmar 3ER</a><h1 class="fairyDust" title="Adaptação extraoficial — veículos e máquinas">Veículo / Máquina</h1></div>
+  <div class="container_dados tv-v-brand"><a href="https://tagmarzero.com/zeropedia/#busca" class="tagmarlink tagmarLogoText">Tagmar 3ER</a><h1 class="fairyDust" title="Adaptação extraoficial — veículos e máquinas">Veículo / Máquina</h1></div>
   <div class="container_dados tagmar-identity tv-v-identity">
     <div class="tagmar-portrait-cell">{{#if portraitIsVideo}}<video class="tagmar-portrait" src="{{portraitSrc}}" autoplay loop muted playsinline preload="metadata" {{#if editable}}role="button" tabindex="0"{{/if}} title="Alterar retrato"></video>{{else}}<img class="tagmar-portrait" src="{{portraitSrc}}" data-edit="img" alt="{{actor.name}}" title="Alterar retrato" {{#if editable}}role="button" tabindex="0"{{/if}}>{{/if}}</div>
     <div class="tagmar-name"><h1 class="fairyDust"><input name="name" type="text" value="{{actor.name}}" aria-label="Nome do veículo"></h1>{{#unless system.absorcao.value}}<div class="tv-v-status">Inoperante — sem ABS</div>{{/unless}}</div>

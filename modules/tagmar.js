@@ -655,7 +655,7 @@ Hooks.on('renderSceneControls', function () {
 function boasVindas () {
   if(!game.user.getFlag("tagmar3er-oficial","boasVindas")) {
     let contento = '<h1 class="fairyDust rola" style="text-align:center;">Tagmar 3ER Oficial</h1>';
-    let tagmar_prj = '<p class="rola_desc mediaeval">Conheça sobre o <a href="https://tagmar.com.br/" title="Acessar o site de Tagmar">Projeto Tagmar</a>.</p>';
+    let tagmar_prj = '<p class="rola_desc mediaeval">Consulte a <a href="https://tagmarzero.com/zeropedia/" title="Pesquisar no Tagmar Zero">ZeroPédia</a>.</p>';
     let sys_text = '<p class="rola_desc mediaeval">Saiba mais sobre o sistema <a href="https://foundryvtt.com/packages/tagmar">Tagmar RPG no Foundry</a> e também no <a href="https://github.com/marcoswalker/tagmar">GitHub</a>.</p>';
     let youtChan = '<p class="rola_desc mediaeval">Acesse nosso canal no <a href="https://www.youtube.com/channel/UCDyR_0eg3TjV5r5cOUqQaSQ">Youtube</a>.</p>';
     let credits = '<p class="rola_desc"><span class="creditos mediaeval">por Vinicius Fernandez (Pirata) e Marcos Walker</span></p>'

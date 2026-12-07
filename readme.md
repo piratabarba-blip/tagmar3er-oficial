@@ -477,13 +477,13 @@ O projeto original de Marcos Walker está disponível em: https://github.com/mar
 
 ### Atribuição ao Tagmar
 
-Este pacote utiliza e adapta materiais disponibilizados pelo [Projeto Tagmar](https://tagmar.com.br/), derivados da obra **Tagmar – RPG de Aventura Medieval (© 1991)**, de autoria de **Marcelo Rodrigues, Ygor Moraes Esteves da Silva, Julio Augusto Cezar Junior e Leonardo Nahoum Pache de Faria**. Os créditos das contribuições posteriores pertencem aos respectivos autores e colaboradores identificados nos livros e materiais do Projeto Tagmar.
+Este pacote utiliza e adapta materiais disponibilizados pelo [Projeto Tagmar](https://tagmarzero.com/zeropedia/), derivados da obra **Tagmar – RPG de Aventura Medieval (© 1991)**, de autoria de **Marcelo Rodrigues, Ygor Moraes Esteves da Silva, Julio Augusto Cezar Junior e Leonardo Nahoum Pache de Faria**. Os créditos das contribuições posteriores pertencem aos respectivos autores e colaboradores identificados nos livros e materiais do Projeto Tagmar.
 
 O conteúdo derivado do Tagmar e suas adaptações neste pacote são distribuídos sob a licença **Creative Commons Atribuição-NãoComercial-CompartilhaIgual 3.0 Brasil (CC BY-NC-SA 3.0 BR)**. A reutilização deve preservar a atribuição, respeitar a condição não comercial e manter a mesma licença para adaptações desse conteúdo, conforme os termos da licença.
 
 Nesta implementação, o material foi convertido e organizado em fichas e compêndios digitais, com adequações de formato e integração ao Foundry VTT. A autoria da obra original e dos materiais de referência não é transferida aos responsáveis por essa adaptação.
 
-- Fonte e declaração de licenciamento do Tagmar: https://tagmar.com.br/LicenciamentoUsado.aspx
+- Fonte e declaração de licenciamento do Tagmar: https://tagmarzero.com/zeropedia/LicenciamentoUsado.aspx
 - Licença CC BY-NC-SA 3.0 BR: https://creativecommons.org/licenses/by-nc-sa/3.0/br/
 - Texto legal da licença: https://creativecommons.org/licenses/by-nc-sa/3.0/br/legalcode
 

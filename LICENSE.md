@@ -18,9 +18,9 @@ Os materiais do Projeto Tagmar utilizados neste pacote derivam da obra **Tagmar 
 
 Esta implementação converte e organiza o material em fichas e compêndios digitais, com adequações de formato e integração ao Foundry VTT. O conteúdo derivado e essas adaptações permanecem sob **CC BY-NC-SA 3.0 BR**, com atribuição, uso não comercial e compartilhamento pela mesma licença, conforme seus termos. Os créditos de **Marcos Walker e Vinicius Fernandez** pela implementação do sistema não substituem os créditos dos autores do material Tagmar.
 
-Fonte: https://tagmar.com.br/
+Fonte: https://tagmarzero.com/zeropedia/
 
-Licenciamento oficial: https://tagmar.com.br/LicenciamentoUsado.aspx
+Licenciamento oficial: https://tagmarzero.com/zeropedia/LicenciamentoUsado.aspx
 
 Resumo da licença: https://creativecommons.org/licenses/by-nc-sa/3.0/br/
 
