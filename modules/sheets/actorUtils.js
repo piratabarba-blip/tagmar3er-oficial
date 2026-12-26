@@ -711,8 +711,9 @@ export function _attEfEhVB(data, updatePers, atributosEfetivos = null) {
         updatePers["system.ef.max"] = efMax;
         updatePers["system.vb"] = vbTotal
     }
-    if (data.document.system.ef.value > efMax) {
-        updatePers["system.ef.value"] = efMax;
+    const saldoEfFx = _saldoRecursoFx(data.document, "EF");
+    if (data.document.system.ef.value - saldoEfFx > efMax) {
+        updatePers["system.ef.value"] = efMax + saldoEfFx;
     }
 }
 
