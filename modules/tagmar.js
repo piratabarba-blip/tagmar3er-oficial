@@ -1642,3 +1642,5 @@ function rollItemMacro(itemName, extra) {
   // Trigger the item roll
   return item.rollTagmarItem({fromSheet:true});
 }
+
+import './mobile-player.mjs';
